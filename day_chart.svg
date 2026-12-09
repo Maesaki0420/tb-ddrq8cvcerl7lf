@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 590" width="1100" height="590" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="590" fill="#11141b"/>
 <text x="70" y="34" fill="#e8ecf4" font-size="26" font-weight="700">12/9（水）　日経レバ1570　5分足</text>
-<text x="1070" y="34" fill="#8a93a6" font-size="18" text-anchor="end">10:01 更新</text>
+<text x="1070" y="34" fill="#8a93a6" font-size="18" text-anchor="end">10:31 更新</text>
 <line x1="70" x2="1070" y1="417.2" y2="417.2" stroke="#262c3a"/><text x="62" y="421.2" fill="#8a93a6" font-size="16" text-anchor="end">54,250</text>
 <line x1="70" x2="1070" y1="331.4" y2="331.4" stroke="#262c3a"/><text x="62" y="335.4" fill="#8a93a6" font-size="16" text-anchor="end">54,500</text>
 <line x1="70" x2="1070" y1="245.5" y2="245.5" stroke="#262c3a"/><text x="62" y="249.5" fill="#8a93a6" font-size="16" text-anchor="end">54,750</text>
@@ -28,4 +28,10 @@
 <line x1="190.3" x2="190.3" y1="111.6" y2="156.2" stroke="#e5534b"/><rect x="185.8" y="139.1" width="8.9" height="3.4" fill="#e5534b"/>
 <line x1="202.9" x2="202.9" y1="125.3" y2="211.2" stroke="#3fa7d6"/><rect x="198.5" y="139.1" width="8.9" height="41.2" fill="#3fa7d6"/>
 <line x1="215.6" x2="215.6" y1="180.3" y2="238.6" stroke="#3fa7d6"/><rect x="211.1" y="180.3" width="8.9" height="13.7" fill="#3fa7d6"/>
+<line x1="228.2" x2="228.2" y1="132.2" y2="207.7" stroke="#e5534b"/><rect x="223.8" y="180.3" width="8.9" height="10.3" fill="#e5534b"/>
+<line x1="240.9" x2="240.9" y1="173.4" y2="231.8" stroke="#3fa7d6"/><rect x="236.5" y="176.8" width="8.9" height="27.5" fill="#3fa7d6"/>
+<line x1="253.5" x2="253.5" y1="176.8" y2="317.6" stroke="#3fa7d6"/><rect x="249.1" y="204.3" width="8.9" height="92.7" fill="#3fa7d6"/>
+<line x1="266.2" x2="266.2" y1="221.5" y2="334.8" stroke="#3fa7d6"/><rect x="261.8" y="300.5" width="8.9" height="30.9" fill="#3fa7d6"/>
+<line x1="278.9" x2="278.9" y1="266.1" y2="331.4" stroke="#e5534b"/><rect x="274.4" y="266.1" width="8.9" height="58.4" fill="#e5534b"/>
+<line x1="291.5" x2="291.5" y1="242.1" y2="317.6" stroke="#3fa7d6"/><rect x="287.1" y="266.1" width="8.9" height="6.9" fill="#3fa7d6"/>
 </svg>
