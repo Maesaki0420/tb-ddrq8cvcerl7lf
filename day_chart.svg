@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 880" width="1100" height="880" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
-<rect width="1100" height="880" fill="#11141b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 690" width="1100" height="690" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
+<rect width="1100" height="690" fill="#11141b"/>
 <text x="70" y="34" fill="#e8ecf4" font-size="26" font-weight="700">12/10（木）　日経レバ1570　5分足</text>
-<text x="1070" y="34" fill="#8a93a6" font-size="18" text-anchor="end">12:21 更新</text>
+<text x="1070" y="34" fill="#8a93a6" font-size="18" text-anchor="end">12:31 更新</text>
 <text x="70" y="58" fill="#e8ecf4" font-size="18" font-weight="700">ORB幅＝640円（1.14%）</text>
 <line x1="70" x2="1070" y1="609.8" y2="609.8" stroke="#262c3a"/><text x="62" y="613.8" fill="#8a93a6" font-size="16" text-anchor="end">54,120</text>
 <line x1="70" x2="1070" y1="500.1" y2="500.1" stroke="#262c3a"/><text x="62" y="504.1" fill="#8a93a6" font-size="16" text-anchor="end">54,780</text>
@@ -47,6 +47,7 @@
 <line x1="418.1" x2="418.1" y1="428.6" y2="476.8" stroke="#e5534b"/><rect x="413.7" y="436.9" width="8.9" height="5.0" fill="#e5534b"/>
 <line x1="430.8" x2="430.8" y1="435.3" y2="463.5" stroke="#3fa7d6"/><rect x="426.3" y="440.3" width="8.9" height="11.6" fill="#3fa7d6"/>
 <line x1="443.4" x2="443.4" y1="440.3" y2="463.5" stroke="#e5534b"/><rect x="439.0" y="446.9" width="8.9" height="6.6" fill="#e5534b"/>
+<line x1="456.1" x2="456.1" y1="443.6" y2="443.6" stroke="#e5534b"/><rect x="451.6" y="443.6" width="8.9" height="1.5" fill="#e5534b"/>
 <line x1="215.6" x2="215.6" y1="94" y2="329.2" stroke="#ffd166" stroke-width="1.3" stroke-dasharray="3 4" opacity=".85"/>
 <path d="M215.6 344.2 l7 -12 h-14z" fill="#ffd166" stroke="#11141b"/>
 <text x="215.6" y="88" fill="#ffd166" font-size="17" font-weight="700" text-anchor="middle">売りで入った　55,760</text>
@@ -59,11 +60,4 @@
 <line x1="418.1" x2="418.1" y1="169" y2="428.9" stroke="#ff8fa3" stroke-width="1.3" stroke-dasharray="3 4" opacity=".85"/>
 <path d="M418.1 430.9 l6 6 l-6 6 l-6 -6z" fill="#ff8fa3" stroke="#11141b"/>
 <text x="418.1" y="163" fill="#ff8fa3" font-size="17" font-weight="700" text-anchor="middle">トレース・エグジット　55,160</text>
-<rect x="70" y="665.0" width="1000" height="17.5" fill="#ff0000" opacity=".14"/><rect x="70" y="822.5" width="1000" height="17.5" fill="#b266ff" opacity=".16"/>
-<line x1="70" x2="1070" y1="682.5" y2="682.5" stroke="#3a4256" stroke-dasharray="3 3"/><text x="62" y="687.5" fill="#8a93a6" font-size="16" text-anchor="end">+80</text>
-<line x1="70" x2="1070" y1="752.5" y2="752.5" stroke="#3a4256"/><text x="62" y="757.5" fill="#8a93a6" font-size="16" text-anchor="end">0</text>
-<line x1="70" x2="1070" y1="822.5" y2="822.5" stroke="#3a4256" stroke-dasharray="3 3"/><text x="62" y="827.5" fill="#8a93a6" font-size="16" text-anchor="end">−80</text>
-<text x="70" y="657" fill="#e8ecf4" font-size="17" font-weight="700">RCI　<tspan fill="#ffff00">9本（短期）</tspan>　<tspan fill="#19e6ff">26本（長期）</tspan></text>
-<polyline points="76.3,744.9 89.0,739.2 101.6,739.2 114.3,729.5 127.0,717.1 139.6,705.1 152.3,695.8 164.9,694.1 177.6,688.2 190.3,685.8 202.9,683.2 215.6,686.9 228.2,691.2 240.9,695.8 253.5,700.4 266.2,706.0 278.9,712.6 291.5,721.4 304.2,731.3 316.8,741.8 329.5,753.5 342.2,769.8 354.8,784.5 367.5,800.6 380.1,817.6 392.8,833.3 405.4,832.4 418.1,828.6 430.8,825.3 443.4,820.5" fill="none" stroke="#19e6ff" stroke-width="1.8"/>
-<polyline points="76.3,724.4 89.0,724.4 101.6,704.4 114.3,682.5 127.0,684.0 139.6,688.3 152.3,705.8 164.9,723.0 177.6,763.8 190.3,816.3 202.9,825.4 215.6,826.9 228.2,826.9 240.9,834.2 253.5,837.1 266.2,837.1 278.9,826.9 291.5,819.6 304.2,809.4 316.8,809.4 329.5,809.4 342.2,816.7 354.8,816.7 367.5,822.5 380.1,809.4 392.8,784.2 405.4,743.4 418.1,690.9 430.8,676.7 443.4,677.0" fill="none" stroke="#ffff00" stroke-width="1.8"/>
 </svg>
