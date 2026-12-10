@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 690" width="1100" height="690" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="690" fill="#11141b"/>
 <text x="70" y="34" fill="#e8ecf4" font-size="26" font-weight="700">12/10（木）　日経レバ1570　5分足</text>
-<text x="1070" y="34" fill="#8a93a6" font-size="18" text-anchor="end">11:31 更新</text>
+<text x="1070" y="34" fill="#8a93a6" font-size="18" text-anchor="end">12:01 更新</text>
+<text x="70" y="58" fill="#e8ecf4" font-size="18" font-weight="700">ORB幅＝640円（1.14%）</text>
 <line x1="70" x2="1070" y1="609.8" y2="609.8" stroke="#262c3a"/><text x="62" y="613.8" fill="#8a93a6" font-size="16" text-anchor="end">54,120</text>
 <line x1="70" x2="1070" y1="500.1" y2="500.1" stroke="#262c3a"/><text x="62" y="504.1" fill="#8a93a6" font-size="16" text-anchor="end">54,780</text>
 <line x1="70" x2="1070" y1="390.4" y2="390.4" stroke="#262c3a"/><text x="62" y="394.4" fill="#8a93a6" font-size="16" text-anchor="end">55,440</text>
