@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1030" width="1100" height="1030" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="1030" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="26" font-weight="700">12/11（金）　日経レバ1570　5分足</text>
-<desc id="orbw" data-r="0">ORB幅＝740円（1.42%）</desc>
+<text x="1070" y="34" fill="#8a93a6" font-size="18" text-anchor="end">13:41 更新</text>
 <line x1="70" x2="1070" y1="730.6" y2="730.6" stroke="#262c3a"/><text x="62" y="734.6" fill="#8a93a6" font-size="16" text-anchor="end">51,520</text>
 <line x1="70" x2="1070" y1="621.2" y2="621.2" stroke="#262c3a"/><text x="62" y="625.2" fill="#8a93a6" font-size="16" text-anchor="end">51,840</text>
 <line x1="70" x2="1070" y1="511.9" y2="511.9" stroke="#262c3a"/><text x="62" y="515.9" fill="#8a93a6" font-size="16" text-anchor="end">52,160</text>
@@ -14,8 +14,6 @@
 <line x1="683.9" x2="683.9" y1="212" y2="762" stroke="#1d2230"/><text x="683.9" y="782" fill="#8a93a6" font-size="16" text-anchor="middle">13:00</text>
 <line x1="835.8" x2="835.8" y1="212" y2="762" stroke="#1d2230"/><text x="835.8" y="782" fill="#8a93a6" font-size="16" text-anchor="middle">14:00</text>
 <line x1="987.7" x2="987.7" y1="212" y2="762" stroke="#1d2230"/><text x="987.7" y="782" fill="#8a93a6" font-size="16" text-anchor="middle">15:00</text>
-<line x1="70" x2="1070" y1="457.3" y2="457.3" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="453.3" fill="#ffffff" font-size="16" text-anchor="end">ORB_High＝52,320円</text>
-<line x1="70" x2="1070" y1="710.1" y2="710.1" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="706.1" fill="#ffffff" font-size="16" text-anchor="end">ORB_Low＝51,580円</text>
 <line x1="89.0" x2="89.0" y1="532.4" y2="652.0" stroke="#3fa7d6"/><rect x="84.6" y="576.8" width="8.9" height="71.7" fill="#3fa7d6"/>
 <line x1="101.6" x2="101.6" y1="617.8" y2="710.1" stroke="#3fa7d6"/><rect x="97.2" y="645.2" width="8.9" height="20.5" fill="#3fa7d6"/>
 <line x1="114.3" x2="114.3" y1="488.0" y2="665.7" stroke="#e5534b"/><rect x="109.9" y="508.5" width="8.9" height="157.2" fill="#e5534b"/>
@@ -59,6 +57,7 @@
 <line x1="734.6" x2="734.6" y1="552.9" y2="597.3" stroke="#3fa7d6"/><rect x="730.1" y="559.7" width="8.9" height="34.2" fill="#3fa7d6"/>
 <line x1="747.2" x2="747.2" y1="552.9" y2="590.5" stroke="#e5534b"/><rect x="742.8" y="556.3" width="8.9" height="30.7" fill="#e5534b"/>
 <line x1="759.9" x2="759.9" y1="552.9" y2="587.1" stroke="#3fa7d6"/><rect x="755.4" y="563.2" width="8.9" height="6.8" fill="#3fa7d6"/>
+<line x1="772.5" x2="772.5" y1="552.9" y2="590.5" stroke="#3fa7d6"/><rect x="768.1" y="570.0" width="8.9" height="17.1" fill="#3fa7d6"/>
 <line x1="215.6" x2="215.6" y1="236" y2="350.2" stroke="#ffd166" stroke-width="1.3" stroke-dasharray="3 4" opacity=".85"/>
 <path d="M215.6 351.2 l7 12 h-14z" fill="#ffd166" stroke="#11141b"/>
 <text x="215.6" y="230" fill="#ffd166" font-size="17" font-weight="700" text-anchor="middle">買いで入った　52,610</text>
@@ -71,14 +70,14 @@
 <line x1="70" x2="1070" y1="987.5" y2="987.5" stroke="#3a4256" stroke-dasharray="3 3"/><text x="62" y="992.5" fill="#8a93a6" font-size="16" text-anchor="end">−80</text>
 <text x="70" y="822" fill="#e8ecf4" font-size="17" font-weight="700">RCI　<tspan fill="#ffff00">9本（短期）</tspan>　<tspan fill="#19e6ff">26本（長期）</tspan></text>
 <polyline points="89.0,954.8 101.6,956.8 114.3,956.8 127.0,956.7 139.6,956.1 152.3,955.6 164.9,954.7 177.6,956.2 190.3,962.2 202.9,967.4 215.6,971.1 228.2,974.2 240.9,972.7 253.5,973.0 266.2,974.8 278.9,974.4 291.5,973.6 304.2,971.6 316.8,967.3 329.5,965.1 342.2,963.3 354.8,963.7 367.5,961.2 380.1,959.8 392.8,959.8 405.4,956.2 418.1,968.4 430.8,984.3 443.4,984.2 456.1,987.3" fill="none" stroke="#19e6ff" stroke-width="1.8"/>
-<polyline points="608.0,980.1 620.6,977.9 633.3,969.9 645.9,959.9 658.6,947.7 671.3,931.1 683.9,917.6 696.6,902.3 709.2,886.3 721.9,869.9 734.6,872.2 747.2,867.1 759.9,865.1" fill="none" stroke="#19e6ff" stroke-width="1.8"/>
+<polyline points="608.0,980.1 620.6,977.9 633.3,969.9 645.9,959.9 658.6,947.7 671.3,931.1 683.9,917.6 696.6,902.3 709.2,886.3 721.9,869.9 734.6,872.2 747.2,867.1 759.9,865.1 772.5,864.7" fill="none" stroke="#19e6ff" stroke-width="1.8"/>
 <polyline points="89.0,984.6 101.6,986.0 114.3,981.7 127.0,974.4 139.6,968.5 152.3,964.2 164.9,942.3 177.6,907.3 190.3,854.8 202.9,853.3 215.6,854.8 228.2,867.9 240.9,907.3 253.5,917.5 266.2,970.0 278.9,990.4 291.5,994.8 304.2,990.4 316.8,975.8 329.5,975.8 342.2,975.8 354.8,975.8 367.5,968.9 380.1,980.6 392.8,989.3 405.4,976.2 418.1,952.9 430.8,928.4 443.4,882.5 456.1,866.1" fill="none" stroke="#ffff00" stroke-width="1.8"/>
-<polyline points="608.0,861.7 620.6,835.8 633.3,835.8 645.9,838.8 658.6,840.2 671.3,838.8 683.9,850.4 696.6,866.5 709.2,881.0 721.9,908.4 734.6,914.2 747.2,929.2 759.9,968.5" fill="none" stroke="#ffff00" stroke-width="1.8"/>
+<polyline points="608.0,861.7 620.6,835.8 633.3,835.8 645.9,838.8 658.6,840.2 671.3,838.8 683.9,850.4 696.6,866.5 709.2,881.0 721.9,908.4 734.6,914.2 747.2,929.2 759.9,968.5 772.5,971.5" fill="none" stroke="#ffff00" stroke-width="1.8"/>
 <rect x="852" y="58" width="232" height="106" rx="10" fill="#171c2e" fill-opacity=".94" stroke="#aeb7cc" stroke-width=".8"/>
-<text x="866" y="80" fill="#ffffff" font-size="16">基本　6株</text><text x="1070" y="80" fill="#ffffff" font-size="16" text-anchor="end">52,610円</text>
+<text x="866" y="80" fill="#ffffff" font-size="16">基本　5株</text><text x="1070" y="80" fill="#ffffff" font-size="16" text-anchor="end">52,610円</text>
 <line x1="862" x2="1074" y1="87" y2="87" stroke="#aeb7cc" stroke-opacity=".6" stroke-width=".8"/>
-<text x="866" y="104" fill="#8be28b" font-size="16" font-weight="700">平均単価（6株）</text><text x="1070" y="104" fill="#8be28b" font-size="16" font-weight="700" text-anchor="end">52,610円</text>
+<text x="866" y="104" fill="#8be28b" font-size="16" font-weight="700">平均単価（5株）</text><text x="1070" y="104" fill="#8be28b" font-size="16" font-weight="700" text-anchor="end">52,610円</text>
 <line x1="862" x2="1074" y1="111" y2="111" stroke="#aeb7cc" stroke-opacity=".6" stroke-width=".8"/>
-<text x="866" y="128" fill="#ffff00" font-size="16">今の値段</text><text x="1070" y="128" fill="#ffff00" font-size="16" text-anchor="end">51,990円</text>
-<text x="866" y="150" fill="#7fb5ff" font-size="16" font-weight="700">今日の損益</text><text x="1070" y="150" fill="#7fb5ff" font-size="16" font-weight="700" text-anchor="end">-6,180円</text>
+<text x="866" y="128" fill="#ffff00" font-size="16">今の値段</text><text x="1070" y="128" fill="#ffff00" font-size="16" text-anchor="end">51,940円</text>
+<text x="866" y="150" fill="#7fb5ff" font-size="16" font-weight="700">今日の損益</text><text x="1070" y="150" fill="#7fb5ff" font-size="16" font-weight="700" text-anchor="end">-5,150円</text>
 </svg>
