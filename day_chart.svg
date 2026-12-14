@@ -99,12 +99,12 @@
 <polyline points="620.9,873.4 633.2,894.2 645.5,919.0 657.8,945.6 670.1,958.7 682.4,955.4 694.7,923.7 707.0,884.3 719.3,837.3 731.6,846.0 743.9,886.9 756.3,938.3 768.6,964.5 780.9,983.5 793.2,998.1 805.5,995.2 817.8,982.0 830.1,967.4 842.4,939.7 854.7,901.8 867.0,857.7 879.3,854.8 891.6,867.9 903.9,908.8 916.2,961.2 928.5,952.5 940.8,978.8 953.1,959.1 965.4,945.9 977.7,913.1 990.0,862.4 1002.3,841.7 1014.6,840.6 1026.9,852.2 1039.2,853.7" fill="none" stroke="#ffff00" stroke-width="1.8"/>
 <line x1="98" x2="1070" y1="470.7" y2="470.7" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="466.7" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_High＝53,490円</text>
 <line x1="98" x2="1070" y1="716.9" y2="716.9" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="712.9" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_Low＝52,730円</text>
-<rect x="822" y="58" width="262" height="136" rx="10" fill="#171c2e" fill-opacity=".94" stroke="#aeb7cc" stroke-width=".8"/>
-<text x="836" y="87" fill="#ffffff" font-size="24">基本6株</text><text x="1052" y="87" fill="#ffffff" font-size="24" text-anchor="end">53,870円</text>
-<line x1="832" x2="1074" y1="94" y2="94" stroke="#aeb7cc" stroke-opacity=".6" stroke-width=".8"/>
-<text x="836" y="118" fill="#8be28b" font-size="24" font-weight="700">平均単価</text><text x="1052" y="118" fill="#8be28b" font-size="24" font-weight="700" text-anchor="end">53,870円</text>
-<line x1="832" x2="1074" y1="125" y2="125" stroke="#aeb7cc" stroke-opacity=".6" stroke-width=".8"/>
-<text x="836" y="149" fill="#7fb5ff" font-size="24" font-weight="700">今日の損益</text><text x="1052" y="149" fill="#7fb5ff" font-size="24" font-weight="700" text-anchor="end">-3,180円</text>
-<text x="836" y="178" fill="#7fb5ff" font-size="24" font-weight="700">処分の値段</text><text x="1052" y="178" fill="#7fb5ff" font-size="24" font-weight="700" text-anchor="end">53,340円</text>
+<rect x="770" y="58" width="314" height="136" rx="10" fill="#171c2e" fill-opacity=".94" stroke="#aeb7cc" stroke-width=".8"/>
+<text x="784" y="87" fill="#ffffff" font-size="24">基本6株</text><text x="1052" y="87" fill="#ffffff" font-size="24" text-anchor="end">53,870円</text>
+<line x1="780" x2="1074" y1="94" y2="94" stroke="#aeb7cc" stroke-opacity=".6" stroke-width=".8"/>
+<text x="784" y="118" fill="#8be28b" font-size="24" font-weight="700">平均単価</text><text x="1052" y="118" fill="#8be28b" font-size="24" font-weight="700" text-anchor="end">53,870円</text>
+<line x1="780" x2="1074" y1="125" y2="125" stroke="#aeb7cc" stroke-opacity=".6" stroke-width=".8"/>
+<text x="784" y="149" fill="#7fb5ff" font-size="24" font-weight="700">今日の損益</text><text x="1052" y="149" fill="#7fb5ff" font-size="24" font-weight="700" text-anchor="end">-3,180円</text>
+<text x="784" y="178" fill="#7fb5ff" font-size="24" font-weight="700">処分の値段</text><text x="1052" y="178" fill="#7fb5ff" font-size="24" font-weight="700" text-anchor="end">53,340円</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
