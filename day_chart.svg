@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1030" width="1100" height="1030" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="1030" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="30" font-weight="700">12/14（月）　日経レバ1570　5分足</text>
-<line x1="98" x2="1070" y1="708.8" y2="708.8" stroke="#262c3a"/><text x="90" y="712.8" fill="#8a93a6" font-size="24" text-anchor="end">1,000</text>
-<line x1="98" x2="1070" y1="487.0" y2="487.0" stroke="#262c3a"/><text x="90" y="491.0" fill="#8a93a6" font-size="24" text-anchor="end">1,005</text>
-<line x1="98" x2="1070" y1="265.2" y2="265.2" stroke="#262c3a"/><text x="90" y="269.2" fill="#8a93a6" font-size="24" text-anchor="end">1,010</text>
+<line x1="98" x2="1070" y1="722.2" y2="722.2" stroke="#262c3a"/><text x="90" y="726.2" fill="#8a93a6" font-size="24" text-anchor="end">52,720</text>
+<line x1="98" x2="1070" y1="614.7" y2="614.7" stroke="#262c3a"/><text x="90" y="618.7" fill="#8a93a6" font-size="24" text-anchor="end">52,800</text>
+<line x1="98" x2="1070" y1="507.2" y2="507.2" stroke="#262c3a"/><text x="90" y="511.2" fill="#8a93a6" font-size="24" text-anchor="end">52,880</text>
+<line x1="98" x2="1070" y1="399.6" y2="399.6" stroke="#262c3a"/><text x="90" y="403.6" fill="#8a93a6" font-size="24" text-anchor="end">52,960</text>
+<line x1="98" x2="1070" y1="292.1" y2="292.1" stroke="#262c3a"/><text x="90" y="296.1" fill="#8a93a6" font-size="24" text-anchor="end">53,040</text>
 <line x1="104.2" x2="104.2" y1="212" y2="762" stroke="#1d2230"/><text x="104.2" y="782" fill="#8a93a6" font-size="24" text-anchor="middle">9:00</text>
 <line x1="251.8" x2="251.8" y1="212" y2="762" stroke="#1d2230"/><text x="251.8" y="782" fill="#8a93a6" font-size="24" text-anchor="middle">10:00</text>
 <line x1="399.4" x2="399.4" y1="212" y2="762" stroke="#1d2230"/><text x="399.4" y="782" fill="#8a93a6" font-size="24" text-anchor="middle">11:00</text>
@@ -11,7 +13,8 @@
 <line x1="694.7" x2="694.7" y1="212" y2="762" stroke="#1d2230"/><text x="694.7" y="782" fill="#8a93a6" font-size="24" text-anchor="middle">13:00</text>
 <line x1="842.4" x2="842.4" y1="212" y2="762" stroke="#1d2230"/><text x="842.4" y="782" fill="#8a93a6" font-size="24" text-anchor="middle">14:00</text>
 <line x1="990.0" x2="990.0" y1="212" y2="762" stroke="#1d2230"/><text x="990.0" y="782" fill="#8a93a6" font-size="24" text-anchor="middle">15:00</text>
-<text x="550.0" y="515.0" fill="#8a93a6" font-size="24" text-anchor="middle">まだ5分足がありません</text>
+<line x1="104.2" x2="104.2" y1="265.2" y2="708.8" stroke="#e5534b"/><rect x="99.8" y="413.1" width="8.6" height="295.7" fill="#e5534b"/>
+<line x1="104.2" x2="104.2" y1="265.2" y2="681.9" stroke="#e5534b"/><rect x="99.8" y="386.2" width="8.6" height="282.3" fill="#e5534b"/>
 <rect x="98" y="830.0" width="972" height="17.5" fill="#ff0000" opacity=".14"/><rect x="98" y="987.5" width="972" height="17.5" fill="#b266ff" opacity=".16"/>
 <line x1="98" x2="1070" y1="847.5" y2="847.5" stroke="#3a4256" stroke-dasharray="3 3"/><text x="90" y="852.5" fill="#8a93a6" font-size="24" text-anchor="end">+80</text>
 <line x1="98" x2="1070" y1="917.5" y2="917.5" stroke="#3a4256"/><text x="90" y="922.5" fill="#8a93a6" font-size="24" text-anchor="end">0</text>
