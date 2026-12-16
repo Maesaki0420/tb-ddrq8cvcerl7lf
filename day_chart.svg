@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1024" width="1100" height="1024" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="1024" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="30" font-weight="700">12/16（水）　日経レバ1570　5分足</text>
-<line x1="98" x2="1070" y1="899.3" y2="899.3" stroke="#262c3a"/><text x="90" y="903.3" fill="#8a93a6" font-size="24" text-anchor="end">49,800</text>
-<line x1="98" x2="1070" y1="750.6" y2="750.6" stroke="#262c3a"/><text x="90" y="754.6" fill="#8a93a6" font-size="24" text-anchor="end">49,950</text>
-<line x1="98" x2="1070" y1="601.9" y2="601.9" stroke="#262c3a"/><text x="90" y="605.9" fill="#8a93a6" font-size="24" text-anchor="end">50,100</text>
-<line x1="98" x2="1070" y1="453.1" y2="453.1" stroke="#262c3a"/><text x="90" y="457.1" fill="#8a93a6" font-size="24" text-anchor="end">50,250</text>
-<line x1="98" x2="1070" y1="304.4" y2="304.4" stroke="#262c3a"/><text x="90" y="308.4" fill="#8a93a6" font-size="24" text-anchor="end">50,400</text>
+<desc id="orbw" data-r="0">ORB幅＝610円（1.22%）</desc>
+<line x1="98" x2="1070" y1="823.0" y2="823.0" stroke="#262c3a"/><text x="90" y="827.0" fill="#8a93a6" font-size="24" text-anchor="end">49,910</text>
+<line x1="98" x2="1070" y1="670.1" y2="670.1" stroke="#262c3a"/><text x="90" y="674.1" fill="#8a93a6" font-size="24" text-anchor="end">50,140</text>
+<line x1="98" x2="1070" y1="517.2" y2="517.2" stroke="#262c3a"/><text x="90" y="521.2" fill="#8a93a6" font-size="24" text-anchor="end">50,370</text>
+<line x1="98" x2="1070" y1="364.3" y2="364.3" stroke="#262c3a"/><text x="90" y="368.3" fill="#8a93a6" font-size="24" text-anchor="end">50,600</text>
 <line x1="104.2" x2="104.2" y1="212" y2="962" stroke="#1d2230"/><text x="104.2" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">9:00</text>
 <line x1="251.8" x2="251.8" y1="212" y2="962" stroke="#1d2230"/><text x="251.8" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">10:00</text>
 <line x1="399.4" x2="399.4" y1="212" y2="962" stroke="#1d2230"/><text x="399.4" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">11:00</text>
@@ -13,10 +13,14 @@
 <line x1="694.7" x2="694.7" y1="212" y2="962" stroke="#1d2230"/><text x="694.7" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">13:00</text>
 <line x1="842.4" x2="842.4" y1="212" y2="962" stroke="#1d2230"/><text x="842.4" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">14:00</text>
 <line x1="990.0" x2="990.0" y1="212" y2="962" stroke="#1d2230"/><text x="990.0" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">15:00</text>
-<line x1="116.5" x2="116.5" y1="423.4" y2="849.8" stroke="#3fa7d6"/><rect x="112.1" y="433.3" width="8.6" height="366.9" fill="#3fa7d6"/>
-<line x1="128.8" x2="128.8" y1="611.8" y2="889.4" stroke="#e5534b"/><rect x="124.5" y="829.9" width="8.6" height="1.5" fill="#e5534b"/>
-<line x1="141.1" x2="141.1" y1="552.3" y2="849.8" stroke="#e5534b"/><rect x="136.8" y="710.9" width="8.6" height="138.8" fill="#e5534b"/>
-<line x1="153.4" x2="153.4" y1="334.2" y2="710.9" stroke="#e5534b"/><rect x="149.1" y="463.1" width="8.6" height="228.1" fill="#e5534b"/>
-<line x1="165.7" x2="165.7" y1="284.6" y2="552.3" stroke="#e5534b"/><rect x="161.4" y="294.5" width="8.6" height="158.6" fill="#e5534b"/>
+<line x1="116.5" x2="116.5" y1="577.0" y2="862.8" stroke="#3fa7d6"/><rect x="112.1" y="583.7" width="8.6" height="245.9" fill="#3fa7d6"/>
+<line x1="128.8" x2="128.8" y1="703.3" y2="889.4" stroke="#e5534b"/><rect x="124.5" y="849.5" width="8.6" height="1.5" fill="#e5534b"/>
+<line x1="141.1" x2="141.1" y1="663.4" y2="862.8" stroke="#e5534b"/><rect x="136.8" y="769.8" width="8.6" height="93.1" fill="#e5534b"/>
+<line x1="153.4" x2="153.4" y1="517.2" y2="769.8" stroke="#e5534b"/><rect x="149.1" y="603.6" width="8.6" height="152.9" fill="#e5534b"/>
+<line x1="165.7" x2="165.7" y1="484.0" y2="663.4" stroke="#e5534b"/><rect x="161.4" y="490.6" width="8.6" height="106.3" fill="#e5534b"/>
+<line x1="178.0" x2="178.0" y1="464.0" y2="570.4" stroke="#3fa7d6"/><rect x="173.7" y="497.3" width="8.6" height="19.9" fill="#3fa7d6"/>
+<line x1="190.3" x2="190.3" y1="284.6" y2="550.4" stroke="#e5534b"/><rect x="186.0" y="337.8" width="8.6" height="179.5" fill="#e5534b"/>
+<line x1="98" x2="1070" y1="484.0" y2="484.0" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="480.0" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_High＝50,420円</text>
+<line x1="98" x2="1070" y1="889.4" y2="889.4" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="885.4" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_Low＝49,810円</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
