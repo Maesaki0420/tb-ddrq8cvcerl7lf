@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1024" width="1100" height="1024" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="1024" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="30" font-weight="700">12/16（水）　日経レバ1570　5分足</text>
-<text x="12" y="70" fill="#8a93a6" font-size="26">日経レバ：</text><text x="236" y="70" fill="#ffffff" font-size="26" text-anchor="end" style="font-variant-numeric:tabular-nums">51,050</text><text x="246" y="70" fill="#9fdcff" font-size="26" style="font-variant-numeric:tabular-nums">（−1,330円）</text>
-<text x="12" y="102" fill="#8a93a6" font-size="26">日経225：</text><text x="236" y="102" fill="#ffffff" font-size="26" text-anchor="end" style="font-variant-numeric:tabular-nums">57,485</text><text x="246" y="102" fill="#9fdcff" font-size="26" style="font-variant-numeric:tabular-nums">（−713円）</text>
+<text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">51,050</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−1,330円）</text>
+<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">57,485</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−713円）</text>
 <desc id="orbw" data-r="0">ORB幅＝610円（1.22%）</desc>
 <line x1="98" x2="1070" y1="844.3" y2="844.3" stroke="#262c3a"/><text x="90" y="848.3" fill="#8a93a6" font-size="24" text-anchor="end">49,980</text>
 <line x1="98" x2="1070" y1="695.0" y2="695.0" stroke="#262c3a"/><text x="90" y="699.0" fill="#8a93a6" font-size="24" text-anchor="end">50,400</text>
@@ -68,6 +68,6 @@
 <text x="809" y="145" fill="#ff4fd8" font-size="24" font-weight="400">Sターボ5株</text><text x="1070" y="145" fill="#ff4fd8" font-size="24" font-weight="400" text-anchor="end">51,040円</text>
 <text x="809" y="174" fill="#8be28b" font-size="24" font-weight="400">平均単価</text><text x="1070" y="174" fill="#8be28b" font-size="24" font-weight="400" text-anchor="end">50,963円</text>
 <text x="809" y="203" fill="#ff8a80" font-size="24" font-weight="400">含み損益</text><text x="1070" y="203" fill="#ff8a80" font-size="24" font-weight="400" text-anchor="end">+1,390円</text>
-<text x="777" y="87" fill="#8a93a6" font-size="24" text-anchor="end">12:21時点</text>
+<text x="809" y="34" fill="#8a93a6" font-size="24">12:21時点</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
