@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1024" width="1100" height="1024" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="1024" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="30" font-weight="700">12/17（木）　日経レバ1570　5分足</text>
-<text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">54,830</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+2,810円）</text>
-<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">59,581</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+1,548円）</text>
+<text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">54,810</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+2,790円）</text>
+<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">59,600</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+1,567円）</text>
 <desc id="orbw" data-r="0">ORB幅＝680円（1.27%）</desc>
 <line x1="98" x2="1070" y1="851.4" y2="851.4" stroke="#262c3a"/><text x="90" y="855.4" fill="#8a93a6" font-size="24" text-anchor="end">53,320</text>
 <line x1="98" x2="1070" y1="702.2" y2="702.2" stroke="#262c3a"/><text x="90" y="706.2" fill="#8a93a6" font-size="24" text-anchor="end">53,940</text>
@@ -60,6 +60,8 @@
 <line x1="731.6" x2="731.6" y1="492.9" y2="521.8" stroke="#e5534b"/><rect x="727.3" y="492.9" width="8.6" height="14.4" fill="#e5534b"/>
 <line x1="743.9" x2="743.9" y1="485.7" y2="507.3" stroke="#3fa7d6"/><rect x="739.6" y="492.9" width="8.6" height="2.4" fill="#3fa7d6"/>
 <line x1="756.3" x2="756.3" y1="485.7" y2="500.1" stroke="#e5534b"/><rect x="751.9" y="488.1" width="8.6" height="7.2" fill="#e5534b"/>
+<line x1="768.6" x2="768.6" y1="485.7" y2="504.9" stroke="#3fa7d6"/><rect x="764.3" y="488.1" width="8.6" height="2.4" fill="#3fa7d6"/>
+<line x1="780.9" x2="780.9" y1="483.3" y2="500.1" stroke="#3fa7d6"/><rect x="776.6" y="488.1" width="8.6" height="4.8" fill="#3fa7d6"/>
 <line x1="264.1" x2="264.1" y1="254" y2="701.5" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="3 4" opacity=".85"/>
 <circle cx="264.1" cy="254" r="3.6" fill="#ffffff"/>
 <path d="M264.1 702.5 l7 12 h-14z" fill="#ffffff" stroke="#11141b"/>
@@ -75,10 +77,10 @@
 <path d="M335.5 656.7 l7 12 h-14z" fill="#ffffff" stroke="#11141b"/>
 <rect x="343.5" y="331" width="316" height="27" rx="4" fill="#11141b" opacity=".88"/>
 <text x="347.5" y="352" fill="#ff4fd8" font-size="25" font-weight="700" text-anchor="start">Super Turbo +5株　54,100円</text>
-<line x1="756.3" x2="756.3" y1="389" y2="659.0" stroke="#ffff00" stroke-width="1.3" stroke-dasharray="3 4" opacity=".85"/>
-<circle cx="756.3" cy="389" r="3.6" fill="#ffff00"/>
-<path d="M756.3 660.0 l7 12 h-14z" fill="#ffff00" stroke="#11141b"/>
-<rect x="452.3" y="376" width="294" height="27" rx="4" fill="#11141b" opacity=".88"/><text x="744.3" y="397" fill="#ffff00" font-size="25" font-weight="700" text-anchor="end">Trace Exit Set　54,086円</text>
+<line x1="780.9" x2="780.9" y1="389" y2="659.0" stroke="#ffff00" stroke-width="1.3" stroke-dasharray="3 4" opacity=".85"/>
+<circle cx="780.9" cy="389" r="3.6" fill="#ffff00"/>
+<path d="M780.9 660.0 l7 12 h-14z" fill="#ffff00" stroke="#11141b"/>
+<rect x="476.9" y="376" width="294" height="27" rx="4" fill="#11141b" opacity=".88"/><text x="768.9" y="397" fill="#ffff00" font-size="25" font-weight="700" text-anchor="end">Trace Exit Set　54,086円</text>
 <line x1="98" x2="1070" y1="745.5" y2="745.5" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="741.5" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_High＝53,760円</text>
 <line x1="98" x2="1070" y1="909.2" y2="909.2" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="905.2" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_Low＝53,080円</text>
 <rect x="667" y="58" width="417" height="165" rx="10" fill="#171c2e" fill-opacity=".94" stroke="#aeb7cc" stroke-width=".8"/>
@@ -86,7 +88,7 @@
 <text x="681" y="116" fill="#4fc3f7" font-size="24" font-weight="400">Turbo 5株 0.27%</text><text x="1070" y="116" fill="#4fc3f7" font-size="24" font-weight="400" text-anchor="end">54,060円</text>
 <text x="681" y="145" fill="#ff4fd8" font-size="24" font-weight="400">S_Turbo 5株 0.35%</text><text x="1070" y="145" fill="#ff4fd8" font-size="24" font-weight="400" text-anchor="end">54,100円</text>
 <text x="681" y="174" fill="#8be28b" font-size="24" font-weight="400">平均単価</text><text x="1070" y="174" fill="#8be28b" font-size="24" font-weight="400" text-anchor="end">54,016円</text>
-<text x="681" y="203" fill="#ff8a80" font-size="24" font-weight="400">含み損益</text><text x="1070" y="203" fill="#ff8a80" font-size="24" font-weight="400" text-anchor="end">+12,100円</text>
-<text x="681" y="34" fill="#8a93a6" font-size="24">13:31時点</text>
+<text x="681" y="203" fill="#ff8a80" font-size="24" font-weight="400">含み損益</text><text x="1070" y="203" fill="#ff8a80" font-size="24" font-weight="400" text-anchor="end">+11,800円</text>
+<text x="681" y="34" fill="#8a93a6" font-size="24">13:41時点</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
