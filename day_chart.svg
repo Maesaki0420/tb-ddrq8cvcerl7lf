@@ -102,6 +102,6 @@
 <text x="812" y="116" fill="#8be28b" font-size="24" font-weight="400">平均単価</text><text x="1070" y="116" fill="#8be28b" font-size="24" font-weight="400" text-anchor="end">58,550円</text>
 <text x="812" y="145" fill="#7fb5ff" font-size="24" font-weight="400">今日の損益</text><text x="1070" y="145" fill="#7fb5ff" font-size="24" font-weight="400" text-anchor="end">-810円</text>
 <text x="812" y="174" fill="#ff8fa3" font-size="24" font-weight="400">処分の値段</text><text x="1070" y="174" fill="#ff8fa3" font-size="24" font-weight="400" text-anchor="end">58,280円</text>
-<text x="812" y="34" fill="#8a93a6" font-size="24">14:11時点</text>
+<text x="812" y="34" fill="#8a93a6" font-size="24">14:21時点</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
