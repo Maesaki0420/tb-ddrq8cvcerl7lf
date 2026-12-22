@@ -2,7 +2,7 @@
 <rect width="1100" height="1024" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="30" font-weight="700">12/22（火）　日経レバ1570　5分足</text>
 <text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">58,150</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−80円）</text>
-<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">61,433</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−6円）</text>
+<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">61,429</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−9円）</text>
 <desc id="orbw" data-r="0">ORB幅＝760円（1.31%）</desc>
 <line x1="98" x2="1070" y1="953.5" y2="953.5" stroke="#262c3a"/><text x="90" y="957.5" fill="#8a93a6" font-size="24" text-anchor="end">57,540</text>
 <line x1="98" x2="1070" y1="804.0" y2="804.0" stroke="#262c3a"/><text x="90" y="808.0" fill="#8a93a6" font-size="24" text-anchor="end">57,750</text>
