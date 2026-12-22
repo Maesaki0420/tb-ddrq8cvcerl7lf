@@ -2,7 +2,7 @@
 <rect width="1100" height="1024" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="30" font-weight="700">12/22（火）　日経レバ1570　5分足</text>
 <text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">58,280</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+50円）</text>
-<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">61,489</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+51円）</text>
+<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">61,452</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+13円）</text>
 <desc id="orbw" data-r="0">ORB幅＝760円（1.31%）</desc>
 <line x1="98" x2="1070" y1="859.0" y2="859.0" stroke="#262c3a"/><text x="90" y="863.0" fill="#8a93a6" font-size="24" text-anchor="end">57,710</text>
 <line x1="98" x2="1070" y1="708.8" y2="708.8" stroke="#262c3a"/><text x="90" y="712.8" fill="#8a93a6" font-size="24" text-anchor="end">58,000</text>
@@ -87,6 +87,6 @@
 <text x="812" y="116" fill="#8be28b" font-size="24" font-weight="400">平均単価</text><text x="1070" y="116" fill="#8be28b" font-size="24" font-weight="400" text-anchor="end">58,550円</text>
 <text x="812" y="145" fill="#7fb5ff" font-size="24" font-weight="400">今日の損益</text><text x="1070" y="145" fill="#7fb5ff" font-size="24" font-weight="400" text-anchor="end">-810円</text>
 <text x="812" y="174" fill="#ff8fa3" font-size="24" font-weight="400">処分の値段</text><text x="1070" y="174" fill="#ff8fa3" font-size="24" font-weight="400" text-anchor="end">58,280円</text>
-<text x="812" y="34" fill="#8a93a6" font-size="24">12:21時点</text>
+<text x="812" y="34" fill="#8a93a6" font-size="24">12:31時点</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
