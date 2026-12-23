@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1024" width="1100" height="1024" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="1024" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="30" font-weight="700">12/23（水）　日経レバ1570　5分足</text>
-<text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">56,860</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−740円）</text>
-<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">60,721</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−292円）</text>
+<text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">56,880</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−720円）</text>
+<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">60,679</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−334円）</text>
 <desc id="orbw" data-r="0">ORB幅＝530円（0.93%）</desc>
 <line x1="98" x2="1070" y1="889.4" y2="889.4" stroke="#262c3a"/><text x="90" y="893.4" fill="#8a93a6" font-size="24" text-anchor="end">56,680</text>
 <line x1="98" x2="1070" y1="741.1" y2="741.1" stroke="#262c3a"/><text x="90" y="745.1" fill="#8a93a6" font-size="24" text-anchor="end">56,810</text>
@@ -26,8 +26,10 @@
 <line x1="190.3" x2="190.3" y1="318.8" y2="581.3" stroke="#3fa7d6"/><rect x="186.0" y="364.5" width="8.6" height="205.4" fill="#3fa7d6"/>
 <line x1="202.6" x2="202.6" y1="444.3" y2="638.4" stroke="#e5534b"/><rect x="198.3" y="569.9" width="8.6" height="1.5" fill="#e5534b"/>
 <line x1="214.9" x2="214.9" y1="558.5" y2="729.7" stroke="#3fa7d6"/><rect x="210.6" y="569.9" width="8.6" height="114.1" fill="#3fa7d6"/>
+<line x1="227.2" x2="227.2" y1="615.5" y2="741.1" stroke="#e5534b"/><rect x="222.9" y="649.8" width="8.6" height="45.6" fill="#e5534b"/>
+<line x1="239.5" x2="239.5" y1="501.4" y2="661.2" stroke="#3fa7d6"/><rect x="235.2" y="649.8" width="8.6" height="11.4" fill="#3fa7d6"/>
 <line x1="98" x2="1070" y1="284.6" y2="284.6" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="280.6" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_High＝57,210円</text>
 <line x1="98" x2="1070" y1="889.4" y2="889.4" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="885.4" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_Low＝56,680円</text>
-<text x="790" y="34" fill="#8a93a6" font-size="24">09:51時点</text>
+<text x="790" y="34" fill="#8a93a6" font-size="24">10:01時点</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
