@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1024" width="1100" height="1024" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="1024" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="30" font-weight="700">12/23（水）　日経レバ1570　5分足</text>
-<text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">56,920</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−680円）</text>
-<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">60,707</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−306円）</text>
+<text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">56,720</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−880円）</text>
+<text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">60,608</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（−405円）</text>
 <desc id="orbw" data-r="0">ORB幅＝530円（0.93%）</desc>
-<line x1="98" x2="1070" y1="889.4" y2="889.4" stroke="#262c3a"/><text x="90" y="893.4" fill="#8a93a6" font-size="24" text-anchor="end">56,680</text>
-<line x1="98" x2="1070" y1="741.1" y2="741.1" stroke="#262c3a"/><text x="90" y="745.1" fill="#8a93a6" font-size="24" text-anchor="end">56,810</text>
-<line x1="98" x2="1070" y1="592.7" y2="592.7" stroke="#262c3a"/><text x="90" y="596.7" fill="#8a93a6" font-size="24" text-anchor="end">56,940</text>
-<line x1="98" x2="1070" y1="444.3" y2="444.3" stroke="#262c3a"/><text x="90" y="448.3" fill="#8a93a6" font-size="24" text-anchor="end">57,070</text>
-<line x1="98" x2="1070" y1="296.0" y2="296.0" stroke="#262c3a"/><text x="90" y="300.0" fill="#8a93a6" font-size="24" text-anchor="end">57,200</text>
+<line x1="98" x2="1070" y1="825.8" y2="825.8" stroke="#262c3a"/><text x="90" y="829.8" fill="#8a93a6" font-size="24" text-anchor="end">56,700</text>
+<line x1="98" x2="1070" y1="677.2" y2="677.2" stroke="#262c3a"/><text x="90" y="681.2" fill="#8a93a6" font-size="24" text-anchor="end">56,840</text>
+<line x1="98" x2="1070" y1="528.6" y2="528.6" stroke="#262c3a"/><text x="90" y="532.6" fill="#8a93a6" font-size="24" text-anchor="end">56,980</text>
+<line x1="98" x2="1070" y1="380.1" y2="380.1" stroke="#262c3a"/><text x="90" y="384.1" fill="#8a93a6" font-size="24" text-anchor="end">57,120</text>
+<line x1="98" x2="1070" y1="231.5" y2="231.5" stroke="#262c3a"/><text x="90" y="235.5" fill="#8a93a6" font-size="24" text-anchor="end">57,260</text>
 <line x1="104.2" x2="104.2" y1="212" y2="962" stroke="#1d2230"/><text x="104.2" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">9:00</text>
 <line x1="251.8" x2="251.8" y1="212" y2="962" stroke="#1d2230"/><text x="251.8" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">10:00</text>
 <line x1="399.4" x2="399.4" y1="212" y2="962" stroke="#1d2230"/><text x="399.4" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">11:00</text>
@@ -16,24 +16,26 @@
 <line x1="694.7" x2="694.7" y1="212" y2="962" stroke="#1d2230"/><text x="694.7" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">13:00</text>
 <line x1="842.4" x2="842.4" y1="212" y2="962" stroke="#1d2230"/><text x="842.4" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">14:00</text>
 <line x1="990.0" x2="990.0" y1="212" y2="962" stroke="#1d2230"/><text x="990.0" y="982" fill="#8a93a6" font-size="24" text-anchor="middle">15:00</text>
-<line x1="104.2" x2="104.2" y1="467.2" y2="798.1" stroke="#e5534b"/><rect x="99.8" y="626.9" width="8.6" height="1.5" fill="#e5534b"/>
-<line x1="116.5" x2="116.5" y1="410.1" y2="718.2" stroke="#3fa7d6"/><rect x="112.1" y="626.9" width="8.6" height="79.9" fill="#3fa7d6"/>
-<line x1="128.8" x2="128.8" y1="638.4" y2="798.1" stroke="#e5534b"/><rect x="124.5" y="672.6" width="8.6" height="22.8" fill="#e5534b"/>
-<line x1="141.1" x2="141.1" y1="615.5" y2="889.4" stroke="#e5534b"/><rect x="136.8" y="638.4" width="8.6" height="57.1" fill="#e5534b"/>
-<line x1="153.4" x2="153.4" y1="398.7" y2="661.2" stroke="#e5534b"/><rect x="149.1" y="410.1" width="8.6" height="239.7" fill="#e5534b"/>
-<line x1="165.7" x2="165.7" y1="284.6" y2="569.9" stroke="#e5534b"/><rect x="161.4" y="307.4" width="8.6" height="171.2" fill="#e5534b"/>
-<line x1="178.0" x2="178.0" y1="284.6" y2="490.0" stroke="#3fa7d6"/><rect x="173.7" y="307.4" width="8.6" height="34.2" fill="#3fa7d6"/>
-<line x1="190.3" x2="190.3" y1="318.8" y2="581.3" stroke="#3fa7d6"/><rect x="186.0" y="364.5" width="8.6" height="205.4" fill="#3fa7d6"/>
-<line x1="202.6" x2="202.6" y1="444.3" y2="638.4" stroke="#e5534b"/><rect x="198.3" y="569.9" width="8.6" height="1.5" fill="#e5534b"/>
-<line x1="214.9" x2="214.9" y1="558.5" y2="729.7" stroke="#3fa7d6"/><rect x="210.6" y="569.9" width="8.6" height="114.1" fill="#3fa7d6"/>
-<line x1="227.2" x2="227.2" y1="615.5" y2="741.1" stroke="#e5534b"/><rect x="222.9" y="649.8" width="8.6" height="45.6" fill="#e5534b"/>
-<line x1="239.5" x2="239.5" y1="501.4" y2="661.2" stroke="#3fa7d6"/><rect x="235.2" y="649.8" width="8.6" height="11.4" fill="#3fa7d6"/>
-<line x1="251.8" x2="251.8" y1="615.5" y2="878.0" stroke="#3fa7d6"/><rect x="247.5" y="649.8" width="8.6" height="216.8" fill="#3fa7d6"/>
-<line x1="264.1" x2="264.1" y1="649.8" y2="889.4" stroke="#e5534b"/><rect x="259.8" y="661.2" width="8.6" height="205.4" fill="#e5534b"/>
-<line x1="276.4" x2="276.4" y1="592.7" y2="729.7" stroke="#3fa7d6"/><rect x="272.1" y="661.2" width="8.6" height="11.4" fill="#3fa7d6"/>
-<line x1="288.7" x2="288.7" y1="604.1" y2="718.2" stroke="#e5534b"/><rect x="284.4" y="615.5" width="8.6" height="68.5" fill="#e5534b"/>
+<line x1="104.2" x2="104.2" y1="454.4" y2="762.1" stroke="#e5534b"/><rect x="99.8" y="602.9" width="8.6" height="1.5" fill="#e5534b"/>
+<line x1="116.5" x2="116.5" y1="401.3" y2="687.8" stroke="#3fa7d6"/><rect x="112.1" y="602.9" width="8.6" height="74.3" fill="#3fa7d6"/>
+<line x1="128.8" x2="128.8" y1="613.5" y2="762.1" stroke="#e5534b"/><rect x="124.5" y="645.4" width="8.6" height="21.2" fill="#e5534b"/>
+<line x1="141.1" x2="141.1" y1="592.3" y2="847.0" stroke="#e5534b"/><rect x="136.8" y="613.5" width="8.6" height="53.1" fill="#e5534b"/>
+<line x1="153.4" x2="153.4" y1="390.7" y2="634.8" stroke="#e5534b"/><rect x="149.1" y="401.3" width="8.6" height="222.8" fill="#e5534b"/>
+<line x1="165.7" x2="165.7" y1="284.6" y2="549.9" stroke="#e5534b"/><rect x="161.4" y="305.8" width="8.6" height="159.2" fill="#e5534b"/>
+<line x1="178.0" x2="178.0" y1="284.6" y2="475.6" stroke="#3fa7d6"/><rect x="173.7" y="305.8" width="8.6" height="31.8" fill="#3fa7d6"/>
+<line x1="190.3" x2="190.3" y1="316.4" y2="560.5" stroke="#3fa7d6"/><rect x="186.0" y="358.9" width="8.6" height="191.0" fill="#3fa7d6"/>
+<line x1="202.6" x2="202.6" y1="433.1" y2="613.5" stroke="#e5534b"/><rect x="198.3" y="549.9" width="8.6" height="1.5" fill="#e5534b"/>
+<line x1="214.9" x2="214.9" y1="539.2" y2="698.4" stroke="#3fa7d6"/><rect x="210.6" y="549.9" width="8.6" height="106.1" fill="#3fa7d6"/>
+<line x1="227.2" x2="227.2" y1="592.3" y2="709.0" stroke="#e5534b"/><rect x="222.9" y="624.1" width="8.6" height="42.4" fill="#e5534b"/>
+<line x1="239.5" x2="239.5" y1="486.2" y2="634.8" stroke="#3fa7d6"/><rect x="235.2" y="624.1" width="8.6" height="10.6" fill="#3fa7d6"/>
+<line x1="251.8" x2="251.8" y1="592.3" y2="836.4" stroke="#3fa7d6"/><rect x="247.5" y="624.1" width="8.6" height="201.6" fill="#3fa7d6"/>
+<line x1="264.1" x2="264.1" y1="624.1" y2="847.0" stroke="#e5534b"/><rect x="259.8" y="634.8" width="8.6" height="191.0" fill="#e5534b"/>
+<line x1="276.4" x2="276.4" y1="571.1" y2="698.4" stroke="#3fa7d6"/><rect x="272.1" y="634.8" width="8.6" height="10.6" fill="#3fa7d6"/>
+<line x1="288.7" x2="288.7" y1="581.7" y2="687.8" stroke="#e5534b"/><rect x="284.4" y="592.3" width="8.6" height="63.7" fill="#e5534b"/>
+<line x1="301.0" x2="301.0" y1="581.7" y2="762.1" stroke="#3fa7d6"/><rect x="296.7" y="592.3" width="8.6" height="159.2" fill="#3fa7d6"/>
+<line x1="313.3" x2="313.3" y1="730.3" y2="889.4" stroke="#3fa7d6"/><rect x="309.0" y="762.1" width="8.6" height="42.4" fill="#3fa7d6"/>
 <line x1="98" x2="1070" y1="284.6" y2="284.6" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="280.6" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_High＝57,210円</text>
-<line x1="98" x2="1070" y1="889.4" y2="889.4" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="885.4" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_Low＝56,680円</text>
-<text x="790" y="34" fill="#8a93a6" font-size="24">10:21時点</text>
+<line x1="98" x2="1070" y1="847.0" y2="847.0" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="843.0" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_Low＝56,680円</text>
+<text x="790" y="34" fill="#8a93a6" font-size="24">10:31時点</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
