@@ -49,6 +49,6 @@
 <line x1="98" x2="1070" y1="365.2" y2="365.2" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="361.2" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_High＝56,610円</text>
 <line x1="98" x2="1070" y1="869.3" y2="869.3" stroke="#ffffff" stroke-width="1.2" opacity=".95" stroke-dasharray="16 5 3 5 3 5"/><text x="1066" y="865.3" fill="#ffffff" font-size="24" font-weight="700" text-anchor="end" stroke="#0e1117" stroke-width="4" paint-order="stroke">ORB_Low＝56,110円</text>
 <text x="1084" y="1016" fill="#aeb7cc" font-size="22" text-anchor="end">前日終値＝55,390円（12/28）</text>
-<text x="790" y="34" fill="#8a93a6" font-size="24">11:31時点</text>
+<text x="790" y="34" fill="#8a93a6" font-size="24">11:41時点</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
