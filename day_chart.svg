@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1024" width="1100" height="1024" font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif">
 <rect width="1100" height="1024" fill="#11141b"/>
 <text x="12" y="34" fill="#e8ecf4" font-size="30" font-weight="700">12/30（水）　日経レバ1570　5分足</text>
-<text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">57,350</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+450円）</text>
+<text x="12" y="70" fill="#8a93a6" font-size="24">日経レバ</text><text x="112" y="70" fill="#8a93a6" font-size="24">：</text><text x="222" y="70" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">57,490</text><text x="212" y="70" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+590円）</text>
 <text x="12" y="102" fill="#8a93a6" font-size="24">日経225</text><text x="112" y="102" fill="#8a93a6" font-size="24">：</text><text x="222" y="102" fill="#8a93a6" font-size="24" text-anchor="end" style="font-variant-numeric:tabular-nums">60,985</text><text x="212" y="102" fill="#8a93a6" font-size="24" style="font-variant-numeric:tabular-nums">（+230円）</text>
 <desc id="orbw" data-r="0">ORB幅＝470円（0.83%）</desc>
 <line x1="98" x2="1070" y1="855.7" y2="855.7" stroke="#262c3a"/><text x="90" y="859.7" fill="#8a93a6" font-size="24" text-anchor="end">56,640</text>
@@ -42,6 +42,8 @@
 <line x1="436.4" x2="436.4" y1="598.0" y2="660.1" stroke="#1e9e45"/><rect x="432.0" y="613.5" width="8.6" height="37.3" fill="#1e9e45"/>
 <line x1="448.7" x2="448.7" y1="644.5" y2="672.5" stroke="#1e9e45"/><rect x="444.4" y="650.7" width="8.6" height="3.1" fill="#1e9e45"/>
 <line x1="461.0" x2="461.0" y1="629.0" y2="653.8" stroke="#e5534b"/><rect x="456.7" y="635.2" width="8.6" height="18.6" fill="#e5534b"/>
+<line x1="473.3" x2="473.3" y1="629.0" y2="629.0" stroke="#e5534b"/><rect x="469.0" y="629.0" width="8.6" height="1.5" fill="#e5534b"/>
+<line x1="1051.5" x2="1051.5" y1="591.7" y2="591.7" stroke="#e5534b"/><rect x="1047.2" y="591.7" width="8.6" height="1.5" fill="#e5534b"/>
 <line x1="251.8" x2="251.8" y1="334" y2="596.2" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="3 4" opacity=".85"/>
 <circle cx="251.8" cy="334" r="3.6" fill="#ffffff"/>
 <path d="M251.8 597.2 l7 12 h-14z" fill="#ffffff" stroke="#11141b"/>
@@ -65,9 +67,9 @@
 <text x="26" y="172" fill="#4fc3f7" font-size="24" font-weight="400">Turbo 5株 0.23%</text><text x="387" y="172" fill="#4fc3f7" font-size="24" font-weight="400" text-anchor="end">57,590円</text>
 <text x="26" y="201" fill="#ff4fd8" font-size="24" font-weight="400">S_Turbo 5株 0.35%</text><text x="387" y="201" fill="#ff4fd8" font-size="24" font-weight="400" text-anchor="end">57,670円</text>
 <text x="26" y="230" fill="#8be28b" font-size="24" font-weight="400">平均単価</text><text x="387" y="230" fill="#8be28b" font-size="24" font-weight="400" text-anchor="end">57,570円</text>
-<text x="26" y="259" fill="#ffff00" font-size="24" font-weight="400">今の値段</text><text x="387" y="259" fill="#ffff00" font-size="24" font-weight="400" text-anchor="end">57,350円</text>
-<text x="26" y="288" fill="#7fb5ff" font-size="24" font-weight="400">含み損益</text><text x="387" y="288" fill="#7fb5ff" font-size="24" font-weight="400" text-anchor="end">-3,300円</text>
+<text x="26" y="259" fill="#ffff00" font-size="24" font-weight="400">今の値段</text><text x="387" y="259" fill="#ffff00" font-size="24" font-weight="400" text-anchor="end">57,490円</text>
+<text x="26" y="288" fill="#7fb5ff" font-size="24" font-weight="400">含み損益</text><text x="387" y="288" fill="#7fb5ff" font-size="24" font-weight="400" text-anchor="end">-1,200円</text>
 <text x="1084" y="1016" fill="#aeb7cc" font-size="22" text-anchor="end">前日終値＝56,900円（12/29）</text>
-<text x="790" y="34" fill="#8a93a6" font-size="24">11:41時点</text>
+<text x="790" y="34" fill="#8a93a6" font-size="24">15:31時点</text>
 <text x="1084" y="34" fill="#ffffff" font-size="30" font-weight="700" letter-spacing="1" text-anchor="end" style="font-family:'Playfair Display',Georgia,serif">Claude</text>
 </svg>
